@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+  <!-- Left triangle -->
+  <path d="M17 6v12l-8.5-6L17 6z"/>
+  <!-- Rounded vertical bar -->
+  <rect x="6" y="6" width="2" height="12" rx="1"/>
+</svg>

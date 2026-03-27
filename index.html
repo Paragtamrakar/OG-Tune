@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OG Tunes - Feel the Beat 🎧</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    x
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body>
+    <!----------------------------- Here's Our Navbar----------------- -->
+    <div class="navbar flex">
+        <div class="logo">
+            <img class=" invert pointer" src="svgs/logo.svg" alt="logo">
+        </div>
+
+
+        <!-- Here's our searchbar -->
+        <div class="yy flex">
+            <div class="homebtn pointer"><img class=" invert" src="svgs/home.svg" height="25px" alt="Homebutton"></div>
+
+            <div class="searchbar flex">
+                <img class="Searchicon invert pointer" src="svgs/search.svg" height="25px" alt="Searchicon">
+                <input type="text" placeholder="What do you want to play?">
+                <img class="browseicon invert pointer with-line" src="svgs/browse.svg" height="25px" alt="">
+
+            </div>
+        </div>
+
+        <!-- navbar side buttons -->
+        <div class="sidebtns">
+            <ul class="flex">
+                <li><button class="explorebtn pointer">Explore Premium</button></li>
+                <li>
+                    <button class="installbtn flex pointer">
+                        <img class="invert pointer" src="svgs/download.svg" height="15px" alt="">
+                        Install App
+                    </button>
+                </li>
+                <li><button class="bellbtn pointer"><img class="invert" src="svgs/bell.svg" height="15px"
+                            alt=""></button></li>
+                <li><button class="friend pointer"><img class="invert" src="svgs/friend.svg" height="15px"
+                            alt=""></button></li>
+                <li><button class="profile pointer">C</button></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ---------------- Here's our herosections Left side is starts ----------->
+    <div class="left">
+        <div class="header flex pointer">
+            <p>Your Library</p>
+            <div class="create flex pointer">
+                <img class="invert " src="svgs/+.svg" height="15px " alt="">
+                <p> Create</p>
+            </div>
+        </div>
+        <div class="box1 ">
+            <ul class="box1item box">
+                <li class="mb">Create your first playlist</li>
+                <li class="subtext mb">It's easy,we'll help you.</li>
+                <li><button class="pointer">Create playlist</button></li>
+            </ul>
+            <ul class="box1item box">
+                <li class="mb">Let's find some podcasts to follow</li>
+                <li class="subtext mb">We'll keep you updated on new episodes.</li>
+                <button class="pointer">Browse Podcasts</button>
+            </ul>
+        </div>
+    </div>
+    <!------------ Here's our Hero's Right section is starts ------------->
+    <div class="right">
+        <div class="topbtns">
+            <ul class=" rul ">
+                <li><button class="pointer ">All</button></li>
+                <li><button class="pointer f">Music</button></li>
+                <li><button class="pointer f no">Podcasts</button></li>
+            </ul>
+        </div>
+        <div class="headings flex">
+            <h3>Piyush's Playlist</h3>
+            <p class="subtext gray bold p35">Show all</p>
+        </div>
+
+        <!-- ----Cards container section ------>
+
+        <div class="cardcontainer">
+
+        </div>
+    </div>
+
+
+    <!-- Here's our Play bar section -->
+
+
+    <div class="playbar">
+
+        <div id="song-name" class="song-title">Playing: --</div>
+        <div class="playbarbutton">
+            <button id="previousbtn" class="icon control-btn"><img src="svgs/previous.svg" alt=""></button>
+            <button id="playbtn" class="icon control-btn"><img id="playicon" src="svgs/play.svg" alt=""></button>
+            <button id="nextbtn" class="icon control-btn"><img src="svgs/next.svg" alt=""></button>
+        </div>
+
+        <div class="progresscontainer">
+            <span> <img id="song-thumbnail" class="song-thumbnaill" src="https://via.placeholder.com/50" alt=""></span>
+            <span id="currenttime">0:00</span>
+            <input type="range" id="progress-bar" value="0" min="0" max="100">
+            <span id="totalduration">0:00</span>
+        </div>
+    </div>
+
+    <div class="volume-control">
+        <img src="svgs/lowvolume.svg" alt="">
+        <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="1">
+        <img src="svgs/highvolume.svg" alt="">
+    </div>
+
+    <audio id="player"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>

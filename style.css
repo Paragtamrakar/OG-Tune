@@ -1,0 +1,501 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: -0.5px;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: #000000;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+/* -----Here's our Navbar Section -----*/
+
+.navbar {
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    background-color: #000000;
+    width: 100%;
+    height: 70px;
+
+}
+
+.yy {
+    position: relative;
+    left: 140px;
+    gap: 10px;
+}
+
+.homebtn {
+    padding: 6px 12px;
+    border-radius: 50px;
+    background-color: #202020;
+}
+
+.searchbar {
+    z-index: 10;
+    padding: 0 10px;
+    border: 2px solid;
+    border-radius: 50px;
+    background-color: #202020;
+    transition: all 0.5s ease;
+}
+
+.searchbar input {
+    width: 400px;
+    padding: 15px 16px;
+    background-color: transparent;
+    border: none;
+    font-size: 15px;
+
+}
+
+.searchbar:hover {
+    background-color: #2a2a2a;
+    font-size: 16px;
+    border: 1px solid gray;
+}
+
+
+.sidebtns {
+    position: relative;
+    right: 80px;
+}
+
+
+
+.sidebtns>* {
+
+    list-style: none;
+    gap: 25px;
+}
+
+.explorebtn {
+
+    padding: 0 15px;
+    border: none;
+    height: 30px;
+    border-radius: 50px;
+}
+
+.installbtn {
+    gap: 5px;
+    color: gray;
+    background-color: transparent;
+    border: none;
+    height: 35px;
+}
+
+.bellbtn,
+.friend {
+    border: none;
+    height: 15px;
+    background-color: #202020;
+}
+
+/* <!-- ---------------- Here's our herosections Left sife is starts ----------- */
+
+.left {
+    height: 95vh;
+    width: 22vw;
+    padding: 20px;
+    position: fixed;
+    top: 70px;
+    left: 10px;
+    border-radius: 15px;
+    color: white;
+    background-color: #121212;
+}
+
+.header {
+    margin-bottom: 50px;
+    padding: 0 10px;
+    font-size: 13px;
+}
+
+.create {
+    padding: 5px 10px;
+    border-radius: 50px;
+    background-color: #202020;
+    gap: 5px;
+}
+
+.box1item {
+    font-size: 15px;
+    list-style: none;
+}
+
+.box1item button {
+
+    border: none;
+    border-radius: 50px;
+    padding: 5px 15px;
+
+}
+
+/* <!------------ Here's our Hero's Right section is starts -------------> */
+
+.right {
+    width: calc(100vw - 24vw);
+    background-color: #121212;
+    color: white;
+    min-height: 100vh;
+    margin-left: 23vw;
+    margin-top: 48px;
+    border-radius: 15px;
+}
+
+.topbtns {
+    padding: 40px 40px;
+}
+
+.rul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+.rul button {
+
+    border: none;
+    border-radius: 50px;
+    padding: 5px 10px;
+}
+
+.f {
+    color: #ffffff;
+    background-color: #3e3e3e;
+}
+
+.headings h3 {
+    margin: 40px 0 16px 38px;
+    font-size: 25px;
+    font-weight: 500;
+    font-family: sans-serif;
+    color: #818181;
+
+}
+
+.cardcontainer {
+    padding: 0 0 0 45px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    font-size: 14px;
+    overflow-y: scroll;
+    max-height: 70vh;
+}
+
+.card {
+    height: 250px;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.card p {
+    padding: 10px 0 0 0;
+}
+
+.play-button {
+    position: absolute;
+    right: 25px;
+    bottom: 40px;
+    background-color: #1fdf64;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    opacity: 0;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s ease-out;
+    padding: 8px;
+    /* ✅ padding to center SVG perfectly */
+}
+
+.play-button svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.card:hover {
+    background-color: #181818;
+}
+
+.card:hover .play-button {
+    display: flex;
+    bottom: 80px;
+    opacity: 1;
+    cursor: pointer;
+}
+
+/*Here's our Music Playbar */
+
+
+.playbar {
+    max-height: 100px;
+    width: 100%;
+    padding: 15px;
+    position: relative;
+    bottom: 190px;
+    z-index: 10;
+    overflow: hidden;
+    background-color: rgba(29, 28, 28, 0.622);
+    color: white;
+    border-radius: 30px;
+    border: 1px solid rgb(79, 77, 77);
+
+}
+
+.playbar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--bg-image);
+    background-size: cover;
+    background-position: center;
+    filter: blur(10px) brightness(0.6);
+    opacity: 0.7;
+    z-index: -1;
+    transition: background-image 0.4s ease;
+}
+
+.song-title {
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    margin-bottom: 5px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+
+.playbarbutton {
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.icon {
+    border: none;
+    background-color: transparent;
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.progresscontainer {
+    max-height: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#progress-bar {
+    max-width: 500px;
+    height: 4px;
+    flex: 1;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Here is our Volume toggle button*/
+
+.volume-control {
+    position: relative;
+    z-index: 11;
+    bottom: 220px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#volume-slider {
+    width: 100px;
+    height: 4px;
+    background: #444;
+    border-radius: 10px;
+    appearance: none;
+    outline: none;
+    cursor: pointer;
+}
+
+#volume-slider::-webkit-slider-thumb {
+    appearance: none;
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+    background: #1db954;
+    /* Spotify green */
+    border: none;
+    margin-top: -5px;
+}
+
+#volume-slider::-moz-range-thumb {
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+    background: #1db954;
+    border: none;
+}
+
+/*CD player*/
+.song-thumbnaill {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #1db954;
+    /* Spotify green */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
+
+}
+
+/*----------------Media Querries---------------------*/
+
+@media (max-width: 768px) {
+
+    /* Hide .left section */
+    .left {
+        display: none;
+    }
+
+    /* Navbar responsive */
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: 60px;
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    .yy {
+        flex: 1;
+        margin: 0;
+        position: relative;
+        right: 0;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 10px;
+    }
+
+
+    .homebtn,
+    .browseicon {
+        display: none;
+    }
+
+    .searchbar {
+
+        border: none;
+        padding: 2px 8px;
+        background-color: #202020;
+        border-radius: 20px;
+        padding: 0 10px 0 0;
+
+    }
+
+    .searchbar input {
+        max-width: 200px;
+        font-size: 13px;
+        padding: 8px;
+
+    }
+
+    /* Hide side buttons */
+    .sidebtns {
+        display: none;
+    }
+
+    /* Make right full width and top margin remove */
+    .right {
+        width: 100%;
+        margin: 70px auto 0 auto;
+        padding: 10px;
+    }
+
+    .topbtns {
+        padding: 10px;
+    }
+
+    .headings {
+        display: none !important;
+        /* Remove filters and headings */
+    }
+
+    .cardcontainer {
+        padding: 10px;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .card {
+        width: 45%;
+        margin: 5px;
+    }
+
+    .playbar {
+       
+        width: 100%;
+        border-radius: 30px;
+        position: fixed;
+        bottom: 10px;
+        left: 0;
+        right: 0;
+        border-radius: 30px;
+        padding: 10px;
+        z-index: 999;
+    }
+
+    .playbar::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: var(--bg-image);
+        background-size: cover;
+        background-position: center;
+        filter: blur(5px) brightness(0.6);
+        opacity: 1.7;
+        z-index: -1;
+        transition: background-image 0.4s ease;
+    }
+
+    .volume-control {
+        display: none;
+    }
+
+    .song-thumbnaill {
+        display: none;
+
+    }
+
+    body {
+        overflow-x: hidden;
+        padding-bottom: 110px;
+        /* Space for playbar */
+    }
+}
